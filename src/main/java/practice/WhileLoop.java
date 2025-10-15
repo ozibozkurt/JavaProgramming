@@ -1,0 +1,22 @@
+package practice;
+
+public class WhileLoop {
+    public static void main(String[] args) {
+
+        /*
+        .repeated if statement
+        .condition is checked at loop start
+        . loop gets terminated when condition is evaluated to false
+         */
+//print 1-10
+
+        int i = 1;
+        while(i<=10){
+            System.out.println(i);
+            i++;
+        }
+
+
+    }
+
+}
